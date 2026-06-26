@@ -1,0 +1,52 @@
+# === Visual Studio (C++, C#, ASM) ===
+.vs/
+[Bb]in/
+[Oo]bj/
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+*.user
+*.suo
+*.sln.docstates
+*.VC.db
+*.VC.opendb
+*.ipch
+*.aps
+
+# === JetBrains (Rider, WebStorm, CLion, IntelliJ) ===
+.idea/
+*.iws
+*.iml
+*.txt
+# (кроме нужных текстовых файлов, если они есть)
+
+# === Сборка C++ и ASM ===
+*.obj
+*.o
+*.out
+*.exe
+*.pdb
+*.ilk
+*.exp
+*.lib
+*.lst
+*.map
+*.tlog
+*.lastbuildstate
+*.recipe
+
+# === WebStorm / Node.js (если есть лабы по вебу) ===
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+dist/
+.env
+
+# === VS Code ===
+.vscode/
+
+# === Системный мусор ===
+Thumbs.db
+.DS_Store
